@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOTEL TARANIBAS | Comfortable Stay Near Tarapith Mandir, Birbhum</title>
+    <meta name="description" content="Hotel Taranibas - Serene, clean, and family-friendly accommodation near Bharat Sebashram and Tarapith Mandir, Birbhum. Call 9002659086 for direct bookings.">
+
+    <!-- Google Fonts: Cinzel & Playfair Display for Luxury Headings, Plus Jakarta Sans for Clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS Variables & Luxury Heritage Styling -->
+    <style>
+        :root {
+            --navy-deep: #0B192C;
+            --navy-card: #11223B;
+            --navy-glass: rgba(11, 25, 44, 0.88);
+            --gold-primary: #D4AF37;
+            --gold-light: #F3E5AB;
+            --gold-hover: #B89327;
+            --cream-bg: #FAF8F5;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+            --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--cream-bg);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-serif-luxury {
+            font-family: 'Cinzel', 'Playfair Display', serif;
+        }
+
+        /* Glass-morphism Navbar */
+        .glass-nav {
+            background: var(--navy-glass);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+            transition: var(--transition-smooth);
+        }
+
+        /* Hero Background with Uploaded Front Building Photo */
+        .hero-section {
+            min-height: 90vh;
+            background-image: linear-gradient(
+                to bottom,
+                rgba(11, 25, 44, 0.72) 0%,
+                rgba(11, 25, 44, 0.65) 50%,
+                rgba(11, 25, 44, 0.92) 100%
+            ), url('1000209442.jpg');
+            background-size: cover;
+            background-position: center 25%;
+            background-attachment: scroll;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-section {
+                background-attachment: fixed;
+            }
+        }
+
+        /* Gold Accent Utilities */
+        .text-gold {
+            color: var(--gold-primary);
+        }
+
+        .bg-navy {
+            background-color: var(--navy-deep);
+        }
+
+        .bg-navy-card {
+            background-color: var(--navy-card);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold-primary) 0%, #E5C158 50%, var(--gold-hover) 100%);
+            color: var(--navy-deep);
+            font-weight: 700;
+            transition: var(--transition-smooth);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 10px 26px rgba(212, 175, 55, 0.45);
+        }
+
+        .btn-outline-gold {
+            border: 1.5px solid var(--gold-primary);
+            color: var(--gold-primary);
+            background: rgba(11, 25, 44, 0.45);
+            backdrop-filter: blur(6px);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-outline-gold:hover {
+            background-color: var(--gold-primary);
+            color: var(--navy-deep);
+            transform: translateY(-2px);
+        }
+
+        /* Card Hover & Scale Animations */
+        .hover-card {
+            transition: var(--transition-smooth);
+        }
+
+        .hover-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(11, 25, 44, 0.16);
+        }
+
+        .img-zoom-container {
+            overflow: hidden;
+        }
+
+        .img-zoom-container img {
+            transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .img-zoom-container:hover img {
+            transform: scale(1.06);
+        }
+
+        /* Decorative Gold Divider */
+        .gold-divider {
+            width: 70px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+        }
+
+        /* Floating WhatsApp Pulse */
+        @keyframes pulseGold {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+            70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .whatsapp-float {
+            animation: pulseGold 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#D4AF37] selection:text-[#0B192C]">
+
+    <!-- =========================================================
+         FIXED GLASS-MORPHISM NAVBAR
+         ========================================================= -->
+    <header id="navbar" class="glass-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo + Name -->
+                <a href="#home" class="flex items-center space-x-3 group focus:outline-none">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl overflow-hidden border border-[#D4AF37]/50 bg-[#0B192C] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                        <img src="1000209436.png" alt="Hotel Taranibas Logo" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/100x100/0B192C/D4AF37?text=HT'">
+                    </div>
+                    <div>
+                        <span class="block font-serif-luxury text-lg sm:text-xl font-bold tracking-wider text-white group-hover:text-[#D4AF37] transition-colors">
+                            HOTEL TARANIBAS
+                        </span>
+                        <span class="block text-[11px] uppercase tracking-[0.2em] text-[#D4AF37]/90">
+                            Tarapith • Birbhum
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium text-gray-200 hover:text-[#D4AF37] transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-gray-200 hover:text-[#D4AF37] transition-colors">About Us</a>
+                    <a href="#rooms" class="text-sm font-medium text-gray-200 hover:text-[#D4AF37] transition-colors">Rooms & Tariff</a>
+                    <a href="#amenities" class="text-sm font-medium text-gray-200 hover:text-[#D4AF37] transition-colors">Amenities</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-200 hover:text-[#D4AF37] transition-colors">Location & Booking</a>
+                </nav>
+
+                <!-- Desktop Direct Call CTA -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="tel:+919002659086" class="btn-gold px-5 py-2.5 rounded-full text-sm flex items-center space-x-2">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>9002659086</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="flex md:hidden items-center space-x-2">
+                    <a href="tel:+919002659086" aria-label="Call Hotel Taranibas" class="w-10 h-10 rounded-full bg-[#D4AF37] text-[#0B192C] flex items-center justify-center shadow">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-white hover:text-[#D4AF37] hover:bg-white/10 focus:outline-none transition">
+                        <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0B192C]/95 backdrop-blur-xl border-t border-[#D4AF37]/20 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-[#D4AF37]">
+                <i class="fa-solid fa-house w-6 text-[#D4AF37]"></i> Home
+            </a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-[#D4AF37]">
+                <i class="fa-solid fa-hotel w-6 text-[#D4AF37]"></i> About Hotel Taranibas
+            </a>
+            <a href="#rooms" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-[#D4AF37]">
+                <i class="fa-solid fa-bed w-6 text-[#D4AF37]"></i> Rooms & Suites
+            </a>
+            <a href="#amenities" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-[#D4AF37]">
+                <i class="fa-solid fa-bell-concierge w-6 text-[#D4AF37]"></i> Amenities
+            </a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-[#D4AF37]">
+                <i class="fa-solid fa-location-dot w-6 text-[#D4AF37]"></i> Address & Booking
+            </a>
+            <div class="pt-3 border-t border-white/10 flex flex-col gap-2.5">
+                <a href="tel:+919002659086" class="btn-gold w-full py-3 rounded-xl text-center text-sm flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Booking Desk: 9002659086</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         90VH HERO SECTION (WITH FRONT BUILDING PHOTO)
+         ========================================================= -->
+    <section id="home" class="hero-section relative flex items-center justify-center pt-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto text-center text-white z-10 py-12">
+            <!-- Location Pill Badge -->
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-[#0B192C]/80 border border-[#D4AF37]/50 text-[#F3E5AB] text-xs sm:text-sm font-medium mb-6 shadow-lg">
+                <i class="fa-solid fa-om text-[#D4AF37]"></i>
+                <span>Near Bharat Sebashram, Tarapith Mandir, Birbhum</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-serif-luxury text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-wide leading-tight mb-5 drop-shadow-lg">
+                Welcome to <span class="text-gold block sm:inline">HOTEL TARANIBAS</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-gray-200 font-light leading-relaxed mb-8">
+                Experience peaceful comfort, spacious family rooms, and warm Bengali hospitality just steps away from Bharat Sebashram &amp; the sacred Tarapith Temple.
+            </p>
+
+            <!-- Dual CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
+                <a href="tel:+919002659086" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-xl text-base flex items-center justify-center space-x-3">
+                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                    <span>Book Now: 9002659086</span>
+                </a>
+                <a href="#rooms" class="btn-outline-gold w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-bed"></i>
+                    <span>Explore Rooms</span>
+                </a>
+            </div>
+
+            <!-- Quick Trust Strip -->
+            <div class="mt-12 pt-8 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto text-xs sm:text-sm text-gray-300">
+                <div class="flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-person-walking text-[#D4AF37]"></i>
+                    <span>Near Tarapith Mandir</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-snowflake text-[#D4AF37]"></i>
+                    <span>AC &amp; Non-AC Rooms</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-users text-[#D4AF37]"></i>
+                    <span>Large Family Suites</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-clock text-[#D4AF37]"></i>
+                    <span>24/7 Pilgrim Assistance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT HOTEL TARANIBAS & KEY STATS
+         ========================================================= -->
+    <section id="about" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <!-- Left Column: Hotel Exterior Photo Card -->
+            <div class="lg:col-span-6 relative">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white img-zoom-container relative">
+                    <img src="1000209442.jpg" alt="Hotel Taranibas Exterior Building near Bharat Sebashram Tarapith" class="w-full h-[380px] sm:h-[460px] object-cover" onerror="this.src='https://placehold.co/800x600/0B192C/D4AF37?text=HOTEL+TARANIBAS'">
+                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-[#0B192C] via-[#0B192C]/70 to-transparent p-6">
+                        <span class="inline-block px-3 py-1 rounded-md bg-[#D4AF37] text-[#0B192C] text-xs font-bold uppercase tracking-wider mb-1">
+                            Prime Landmark
+                        </span>
+                        <p class="text-white font-medium text-sm sm:text-base">
+                            HOTEL TARANIBAS — Near Bharat Sebashram, Tarapith Mandir
+                        </p>
+                    </div>
+                </div>
+                <!-- Floating Brand Crest Badge -->
+                <div class="hidden sm:flex items-center space-x-3 bg-[#0B192C] text-white p-4 rounded-2xl shadow-xl border border-[#D4AF37]/40 absolute -bottom-6 -right-4">
+                    <img src="1000209436.png" alt="Taranibas Crest" class="w-12 h-12 rounded-lg object-cover">
+                    <div>
+                        <p class="text-xs text-[#D4AF37] uppercase tracking-wider font-semibold">Direct Booking</p>
+                        <a href="tel:+919002659086" class="text-base font-bold hover:text-[#D4AF37] transition">9002659086</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Story & Highlights -->
+            <div class="lg:col-span-6 space-y-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#B89327]">About Our Property</span>
+                    <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#0B192C] mt-2 leading-snug">
+                        Your Peaceful Sanctuary in the Heart of Tarapith
+                    </h2>
+                    <div class="gold-divider my-4"></div>
+                </div>
+
+                <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                    Located conveniently <strong>near Bharat Sebashram and Tarapith Mandir in Birbhum</strong>, <strong>Hotel Taranibas</strong> is dedicated to providing devotees, families, and travelers with a clean, secure, and restful stay.
+                </p>
+
+                <p class="text-gray-600 text-base leading-relaxed">
+                    Whether you are visiting Maa Tara for early morning Mangala Arati or planning a weekend spiritual retreat with your family, our airy multi-story building features well-ventilated rooms, spacious twin-bed family accommodations, and attentive staff ready to assist you round the clock.
+                </p>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+                    <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm text-center hover-card">
+                        <div class="text-2xl font-bold text-[#0B192C] font-serif-luxury">2 Min</div>
+                        <div class="text-xs text-gray-500 mt-1">From Bharat Sebashram</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm text-center hover-card">
+                        <div class="text-2xl font-bold text-[#B89327] font-serif-luxury">24/7</div>
+                        <div class="text-xs text-gray-500 mt-1">Check-In &amp; Support</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm text-center hover-card">
+                        <div class="text-2xl font-bold text-[#0B192C] font-serif-luxury">4+</div>
+                        <div class="text-xs text-gray-500 mt-1">Guests Family Rooms</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm text-center hover-card">
+                        <div class="text-2xl font-bold text-[#B89327] font-serif-luxury">100%</div>
+                        <div class="text-xs text-gray-500 mt-1">Clean &amp; Hygienic</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         ROOMS & ACCOMMODATION (WITH UPLOADED ROOM PHOTO)
+         ========================================================= -->
+    <section id="rooms" class="py-16 sm:py-24 bg-[#0B192C] text-white px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#D4AF37]">Comfortable Stay</span>
+                <h2 class="font-serif-luxury text-3xl sm:text-4xl md:text-5xl font-bold mt-2">
+                    Rooms &amp; Family Suites
+                </h2>
+                <div class="gold-divider mx-auto my-4"></div>
+                <p class="text-gray-300 text-sm sm:text-base">
+                    Spacious, bright, and thoughtfully maintained rooms tailored for couples, solo pilgrims, and large families visiting Tarapith.
+                </p>
+            </div>
+
+            <!-- Rooms Cards Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                <!-- Featured Room Card (Uses Uploaded 2nd Photo: 28bd3b73-e531-4aa6-ae87-2b83a67921ba-1_all_5044.jpg) -->
+                <div class="bg-[#11223B] rounded-3xl overflow-hidden border border-[#D4AF37]/30 shadow-2xl flex flex-col hover-card">
+                    <div class="relative h-72 sm:h-80 img-zoom-container">
+                        <img src="28bd3b73-e531-4aa6-ae87-2b83a67921ba-1_all_5044.jpg" alt="Deluxe Four-Bed AC Family Room at Hotel Taranibas" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/800x500/11223B/D4AF37?text=Deluxe+AC+Family+Room'">
+                        <div class="absolute top-4 left-4 bg-[#D4AF37] text-[#0B192C] text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider shadow">
+                            <i class="fa-solid fa-star mr-1"></i> Most Popular Family Room
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-[#0B192C]/90 backdrop-blur px-3 py-1 rounded-lg text-xs text-[#F3E5AB] border border-[#D4AF37]/40">
+                            <i class="fa-solid fa-snowflake text-[#D4AF37] mr-1"></i> Split AC + Dual Fans
+                        </div>
+                    </div>
+
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                <h3 class="font-serif-luxury text-2xl font-bold text-white">
+                                    Deluxe Twin-Double Bed AC Room
+                                </h3>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-[#D4AF37]">
+                                    Up to 4–5 Guests
+                                </span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Our signature spacious family room featuring two large comfortable double beds with crisp white linen, powerful split air-conditioning, dual ceiling fans, large bright windows with curtains, and direct balcony access.
+                            </p>
+
+                            <!-- Room Features List -->
+                            <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm text-gray-200 mb-6">
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-bed text-[#D4AF37]"></i>
+                                    <span>2 Large Double Beds</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-wind text-[#D4AF37]"></i>
+                                    <span>Split Air Conditioning</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-door-open text-[#D4AF37]"></i>
+                                    <span>Balcony &amp; Large Windows</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-bath text-[#D4AF37]"></i>
+                                    <span>Attached Clean Washroom</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <div>
+                                <span class="block text-xs text-gray-400">Best Direct Tariff</span>
+                                <span class="text-lg font-bold text-[#D4AF37]">Call for Today's Offer</span>
+                            </div>
+                            <div class="flex w-full sm:w-auto gap-2.5">
+                                <button type="button" onclick="selectRoomForBooking('Deluxe Twin-Double Bed AC Room')" class="btn-gold flex-1 sm:flex-initial px-5 py-3 rounded-xl text-sm flex items-center justify-center space-x-2">
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    <span>Book This Room</span>
+                                </button>
+                                <a href="tel:+919002659086" aria-label="Call for Deluxe Room" class="btn-outline-gold px-4 py-3 rounded-xl text-sm flex items-center justify-center">
+                                    <i class="fa-solid fa-phone"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Standard Double Bed Room Card -->
+                <div class="bg-[#11223B] rounded-3xl overflow-hidden border border-white/10 shadow-2xl flex flex-col hover-card">
+                    <div class="relative h-72 sm:h-80 img-zoom-container">
+                        <img src="28bd3b73-e531-4aa6-ae87-2b83a67921ba-1_all_5044.jpg" alt="Standard Double Bed Room at Hotel Taranibas" class="w-full h-full object-cover object-left brightness-95" onerror="this.src='https://placehold.co/800x500/11223B/D4AF37?text=Standard+Double+Room'">
+                        <div class="absolute top-4 left-4 bg-[#0B192C]/90 text-[#D4AF37] border border-[#D4AF37]/50 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider shadow">
+                            Budget &amp; Couple Friendly
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-[#0B192C]/90 backdrop-blur px-3 py-1 rounded-lg text-xs text-gray-200 border border-white/20">
+                            AC &amp; Non-AC Options Available
+                        </div>
+                    </div>
+
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                <h3 class="font-serif-luxury text-2xl font-bold text-white">
+                                    Executive Double Bed Room
+                                </h3>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 text-[#D4AF37]">
+                                    2–3 Guests
+                                </span>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Ideal for couples and small families seeking a peaceful, budget-friendly stay close to Tarapith Mandir. Equipped with fresh bedding, tiled walls, ample natural ventilation, and round-the-clock water &amp; power supply.
+                            </p>
+
+                            <!-- Room Features List -->
+                            <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm text-gray-200 mb-6">
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-bed text-[#D4AF37]"></i>
+                                    <span>1 Cozy Double Bed</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-fan text-[#D4AF37]"></i>
+                                    <span>AC / Non-AC Choice</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-shield-halved text-[#D4AF37]"></i>
+                                    <span>Safe &amp; Quiet Floors</span>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-bolt text-[#D4AF37]"></i>
+                                    <span>24/7 Power &amp; Water</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <div>
+                                <span class="block text-xs text-gray-400">Best Direct Tariff</span>
+                                <span class="text-lg font-bold text-[#D4AF37]">Affordable Pilgrim Rates</span>
+                            </div>
+                            <div class="flex w-full sm:w-auto gap-2.5">
+                                <button type="button" onclick="selectRoomForBooking('Executive Double Bed Room (AC / Non-AC)')" class="btn-gold flex-1 sm:flex-initial px-5 py-3 rounded-xl text-sm flex items-center justify-center space-x-2">
+                                    <i class="fa-solid fa-calendar-check"></i>
+                                    <span>Book This Room</span>
+                                </button>
+                                <a href="tel:+919002659086" aria-label="Call for Executive Room" class="btn-outline-gold px-4 py-3 rounded-xl text-sm flex items-center justify-center">
+                                    <i class="fa-solid fa-phone"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         AMENITIES & GUEST SERVICES
+         ========================================================= -->
+    <section id="amenities" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#B89327]">Guest Comfort</span>
+            <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#0B192C] mt-2">
+                Thoughtful Amenities
+            </h2>
+            <div class="gold-divider mx-auto my-4"></div>
+            <p class="text-gray-600 text-sm sm:text-base">
+                Everything you need for a hassle-free spiritual journey in Tarapith, Birbhum.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Amenity 1 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-om"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">Prime Temple Proximity</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Situated right near Bharat Sebashram and within easy reach of Tarapith Mandir for early morning puja and darshan.
+                </p>
+            </div>
+
+            <!-- Amenity 2 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">Air-Conditioned Comfort</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Modern split AC units and high-speed ceiling fans ensure cool, relaxing interiors throughout the year.
+                </p>
+            </div>
+
+            <!-- Amenity 3 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-people-roof"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">Spacious Family Rooms</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Large four-bedded rooms with twin double beds allow entire families and groups to stay together comfortably.
+                </p>
+            </div>
+
+            <!-- Amenity 4 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-sparkles"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">Sanitized &amp; Clean Linen</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Freshly laundered bedsheets, clean tiled walls, and hygienic attached washrooms prepared before every check-in.
+                </p>
+            </div>
+
+            <!-- Amenity 5 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">24/7 Power &amp; Water</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Uninterrupted electricity backup and round-the-clock water supply so your stay remains completely stress-free.
+                </p>
+            </div>
+
+            <!-- Amenity 6 -->
+            <div class="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover-card">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] text-[#D4AF37] flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <h3 class="font-serif-luxury text-xl font-bold text-[#0B192C] mb-2">Direct Phone &amp; WhatsApp Desk</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Instant room reservation and local travel guidance directly from our management at <strong>9002659086</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION, CONTACT & DIRECT BOOKING FORM
+         ========================================================= -->
+    <section id="contact" class="py-16 sm:py-24 bg-[#F1ECE1] px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#B89327]">Reservations &amp; Directions</span>
+                <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#0B192C] mt-2">
+                    Book Your Stay at Hotel Taranibas
+                </h2>
+                <div class="gold-divider mx-auto my-4"></div>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Call or WhatsApp us directly for zero-commission room rates, or send your check-in details below.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Left Card: Contact Details & Map -->
+                <div class="lg:col-span-5 bg-[#0B192C] text-white rounded-3xl p-7 sm:p-9 shadow-xl flex flex-col justify-between border border-[#D4AF37]/30">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-6">
+                            <img src="1000209436.png" alt="Hotel Taranibas Logo" class="w-14 h-14 rounded-xl border border-[#D4AF37]/40 object-cover">
+                            <div>
+                                <h3 class="font-serif-luxury text-xl font-bold text-white">HOTEL TARANIBAS</h3>
+                                <p class="text-xs text-[#D4AF37] uppercase tracking-wider">Hospitality &amp; Comfort</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-6 mt-8">
+                            <!-- Address -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-11 h-11 rounded-xl bg-white/10 text-[#D4AF37] flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-wider text-[#D4AF37] font-semibold">Hotel Address</h4>
+                                    <p class="text-gray-200 text-base mt-1 leading-relaxed">
+                                        Near Bharat Sebashram, Tarapith Mandir,<br>
+                                        Dist. Birbhum, West Bengal
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Contact & Booking Number -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-11 h-11 rounded-xl bg-white/10 text-[#D4AF37] flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-wider text-[#D4AF37] font-semibold">Contact &amp; Booking Number</h4>
+                                    <a href="tel:+919002659086" class="text-2xl font-bold text-white hover:text-[#D4AF37] transition block mt-1">
+                                        +91 9002659086
+                                    </a>
+                                    <p class="text-xs text-gray-400 mt-0.5">Available 24/7 for Call &amp; WhatsApp Booking</p>
+                                </div>
+                            </div>
+
+                            <!-- Check-in Info -->
+                            <div class="flex items-start space-x-4">
+                                <div class="w-11 h-11 rounded-xl bg-white/10 text-[#D4AF37] flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-clock text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-wider text-[#D4AF37] font-semibold">Reception Hours</h4>
+                                    <p class="text-gray-200 text-sm mt-1">
+                                        24 Hours Open • Flexible Check-in for Pilgrims
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="mt-8 pt-6 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <a href="tel:+919002659086" class="btn-gold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Call 9002659086</span>
+                        </a>
+                        <a href="https://wa.me/919002659086?text=Hello%20Hotel%20Taranibas,%20I%20would%20like%20to%20inquire%20about%20room%20availability%20near%20Tarapith%20Mandir." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm flex items-center justify-center space-x-2 transition shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Card: Interactive Instant Booking Inquiry Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-9 shadow-xl border border-gray-100">
+                    <h3 class="font-serif-luxury text-2xl font-bold text-[#0B192C] mb-2">
+                        Quick Room Availability Inquiry
+                    </h3>
+                    <p class="text-gray-500 text-sm mb-6">
+                        Fill out your stay details below to send an instant booking request directly to our reception WhatsApp or copy your reservation summary.
+                    </p>
+
+                    <form id="booking-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="guest-name" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Full Name *</label>
+                                <input type="text" id="guest-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm">
+                            </div>
+                            <div>
+                                <label for="guest-phone" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Mobile Number *</label>
+                                <input type="tel" id="guest-phone" required placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                            <div>
+                                <label for="checkin-date" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Check-In Date *</label>
+                                <input type="date" id="checkin-date" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm">
+                            </div>
+                            <div>
+                                <label for="nights" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">No. of Nights</label>
+                                <select id="nights" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm bg-white">
+                                    <option value="1 Night">1 Night</option>
+                                    <option value="2 Nights" selected>2 Nights</option>
+                                    <option value="3 Nights">3 Nights</option>
+                                    <option value="4+ Nights">4+ Nights</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="guests" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Total Guests</label>
+                                <select id="guests" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm bg-white">
+                                    <option value="2 Guests">2 Guests</option>
+                                    <option value="3 Guests">3 Guests</option>
+                                    <option value="4 Guests (Family)" selected>4 Guests (Family)</option>
+                                    <option value="5+ Guests (Group)">5+ Guests (Group)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="room-type" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Preferred Room Category</label>
+                            <select id="room-type" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm bg-white">
+                                <option value="Deluxe Twin-Double Bed AC Room">Deluxe Twin-Double Bed AC Room (4-Bed Family Suite)</option>
+                                <option value="Executive Double Bed Room (AC / Non-AC)">Executive Double Bed Room (AC / Non-AC)</option>
+                                <option value="Multiple Rooms for Group">Multiple Rooms for Group</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="special-request" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">Special Requests (Optional)</label>
+                            <textarea id="special-request" rows="2" placeholder="Early morning check-in, ground floor preference, etc." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/25 outline-none transition text-sm"></textarea>
+                        </div>
+
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <button type="submit" class="btn-gold flex-1 py-4 px-6 rounded-xl text-sm sm:text-base flex items-center justify-center space-x-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Send Booking via WhatsApp</span>
+                            </button>
+                            <button type="button" onclick="copyBookingNumber()" class="px-5 py-4 rounded-xl border border-gray-300 hover:border-[#0B192C] text-[#0B192C] font-semibold text-sm flex items-center justify-center space-x-2 transition">
+                                <i class="fa-regular fa-copy"></i>
+                                <span id="copy-btn-text">Copy Number</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Inline Feedback Message Box (No alert() used) -->
+                    <div id="booking-feedback" class="hidden mt-5 p-4 rounded-2xl bg-[#0B192C] text-white border border-[#D4AF37]/50 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-[#D4AF37] text-lg mt-0.5"></i>
+                            <div class="flex-1">
+                                <p class="font-semibold text-[#F3E5AB]">Booking Inquiry Ready!</p>
+                                <p id="feedback-text" class="text-gray-300 text-xs mt-1"></p>
+                                <div class="mt-3 flex flex-wrap gap-2">
+                                    <a id="direct-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-lg bg-[#25D366] text-white text-xs font-bold">
+                                        <i class="fa-brands fa-whatsapp"></i>
+                                        <span>Open WhatsApp</span>
+                                    </a>
+                                    <a href="tel:+919002659086" class="inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-lg bg-[#D4AF37] text-[#0B192C] text-xs font-bold">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>Call 9002659086</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="bg-[#0B192C] text-gray-300 border-t border-[#D4AF37]/25 pt-14 pb-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <img src="1000209436.png" alt="Taranibas Hotel Logo" class="w-14 h-14 rounded-xl border border-[#D4AF37]/40 object-cover">
+                        <div>
+                            <h3 class="font-serif-luxury text-xl font-bold text-white">HOTEL TARANIBAS</h3>
+                            <p class="text-xs text-[#D4AF37] tracking-widest uppercase">Tarapith • Birbhum</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Your trusted home away from home near Bharat Sebashram and Tarapith Mandir. Clean rooms, peaceful ambience, and dedicated pilgrim care.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="font-serif-luxury text-base font-bold text-white uppercase tracking-wider mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-[#D4AF37] transition flex items-center space-x-2"><i class="fa-solid fa-angle-right text-[#D4AF37] text-xs"></i><span>Home</span></a></li>
+                        <li><a href="#about" class="hover:text-[#D4AF37] transition flex items-center space-x-2"><i class="fa-solid fa-angle-right text-[#D4AF37] text-xs"></i><span>About Hotel Taranibas</span></a></li>
+                        <li><a href="#rooms" class="hover:text-[#D4AF37] transition flex items-center space-x-2"><i class="fa-solid fa-angle-right text-[#D4AF37] text-xs"></i><span>Rooms &amp; Family Suites</span></a></li>
+                        <li><a href="#amenities" class="hover:text-[#D4AF37] transition flex items-center space-x-2"><i class="fa-solid fa-angle-right text-[#D4AF37] text-xs"></i><span>Amenities</span></a></li>
+                        <li><a href="#contact" class="hover:text-[#D4AF37] transition flex items-center space-x-2"><i class="fa-solid fa-angle-right text-[#D4AF37] text-xs"></i><span>Location &amp; Booking</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Direct Contact -->
+                <div>
+                    <h4 class="font-serif-luxury text-base font-bold text-white uppercase tracking-wider mb-4">Contact &amp; Booking</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-[#D4AF37] mt-1"></i>
+                            <span>Near Bharat Sebashram, Tarapith Mandir, Birbhum, West Bengal</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-[#D4AF37]"></i>
+                            <a href="tel:+919002659086" class="text-white font-semibold hover:text-[#D4AF37] transition">+91 9002659086</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-brands fa-whatsapp text-[#25D366] text-base"></i>
+                            <a href="https://wa.me/919002659086" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF37] transition">WhatsApp Booking: 9002659086</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>&copy; <span id="current-year"></span> HOTEL TARANIBAS, Tarapith. All Rights Reserved.</p>
+                <p>Near Bharat Sebashram, Tarapith Mandir, Birbhum • Booking: <a href="tel:+919002659086" class="text-[#D4AF37] font-semibold">9002659086</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick Call & WhatsApp Action Buttons for Mobile/Desktop -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col space-y-3">
+        <a href="https://wa.me/919002659086?text=Hello%20Hotel%20Taranibas,%20I%20want%20to%20book%20a%20room." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="whatsapp-float w-13 h-13 p-3.5 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center hover:scale-110 transition-transform">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- =========================================================
+         VANILLA JAVASCRIPT FOR INTERACTIVITY & BOOKING
+         ========================================================= -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set dynamic copyright year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Set default check-in date to tomorrow
+            const checkinInput = document.getElementById('checkin-date');
+            if (checkinInput) {
+                const tomorrow = new Date();
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                checkinInput.value = tomorrow.toISOString().split('T')[0];
+            }
+
+            // Mobile Hamburger Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                }
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                });
+            });
+
+            // Booking Form Handler (Generates WhatsApp message & inline preview)
+            const bookingForm = document.getElementById('booking-form');
+            const bookingFeedback = document.getElementById('booking-feedback');
+            const feedbackText = document.getElementById('feedback-text');
+            const directWaLink = document.getElementById('direct-wa-link');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('guest-name').value.trim();
+                const phone = document.getElementById('guest-phone').value.trim();
+                const checkin = document.getElementById('checkin-date').value;
+                const nights = document.getElementById('nights').value;
+                const guests = document.getElementById('guests').value;
+                const roomType = document.getElementById('room-type').value;
+                const notes = document.getElementById('special-request').value.trim();
+
+                const message = `Hello *HOTEL TARANIBAS*, I would like to book a room:\n` +
+                    `• *Name:* ${name}\n` +
+                    `• *Phone:* ${phone}\n` +
+                    `• *Check-in:* ${checkin}\n` +
+                    `• *Duration:* ${nights}\n` +
+                    `• *Guests:* ${guests}\n` +
+                    `• *Room:* ${roomType}` +
+                    (notes ? `\n• *Note:* ${notes}` : '');
+
+                const encodedMsg = encodeURIComponent(message);
+                const whatsappUrl = `https://wa.me/919002659086?text=${encodedMsg}`;
+
+                // Show inline confirmation box
+                feedbackText.textContent = `Thank you, ${name}! Your inquiry for ${roomType} (${checkin}, ${nights}) is ready to send to 9002659086.`;
+                directWaLink.href = whatsappUrl;
+                bookingFeedback.classList.remove('hidden');
+
+                // Open WhatsApp in new tab
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            });
+        });
+
+        // Pre-select room category from room cards and scroll smoothly to booking form
+        function selectRoomForBooking(roomName) {
+            const roomSelect = document.getElementById('room-type');
+            if (roomSelect) {
+                for (let i = 0; i < roomSelect.options.length; i++) {
+                    if (roomSelect.options[i].value === roomName) {
+                        roomSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    document.getElementById('guest-name')?.focus();
+                }, 600);
+            }
+        }
+
+        // Copy booking phone number using document.execCommand('copy') for iframe compatibility
+        function copyBookingNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '9002659086';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const btnText = document.getElementById('copy-btn-text');
+                if (btnText) {
+                    btnText.textContent = 'Copied: 9002659086';
+                    setTimeout(() => {
+                        btnText.textContent = 'Copy Number';
+                    }, 2500);
+                }
+            } catch (err) {
+                // Fallback handled silently
+            }
+            document.body.removeChild(tempInput);
+        }
+    </script>
+</body>
+</html>
